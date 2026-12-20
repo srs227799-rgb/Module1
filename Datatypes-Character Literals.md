@@ -12,8 +12,7 @@ print('T')
 print('a')
 
 ## Output
-T
-a
+<img width="312" height="181" alt="image" src="https://github.com/user-attachments/assets/8958bd17-bc87-43bc-8146-c48d753b26c1" />
 
 ## Result
 Thus, the Python program to print the character literals 'T' and 'a' was executed successfully.
