@@ -20,8 +20,7 @@ else:
     print("ODD")
 
 ## Output
-Enter a number: 10
-EVEN
+<img width="315" height="177" alt="image" src="https://github.com/user-attachments/assets/87613f34-6849-4971-8cef-f595616029b5" />
 
 ## Result
 Thus, the Python program to check whether a given number is even or odd using if...else statements was executed successfully.
